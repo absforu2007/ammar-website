@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Ammar 🌹</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: white;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        /* Rose border */
+        .rose-border {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .rose {
+            position: absolute;
+            font-size: 35px;
+        }
+
+        /* Top */
+        .r1 { top: 5px; left: 2%; }
+        .r2 { top: 5px; left: 12%; }
+        .r3 { top: 5px; left: 22%; }
+        .r4 { top: 5px; left: 32%; }
+        .r5 { top: 5px; left: 42%; }
+        .r6 { top: 5px; left: 52%; }
+        .r7 { top: 5px; left: 62%; }
+        .r8 { top: 5px; left: 72%; }
+        .r9 { top: 5px; left: 82%; }
+        .r10 { top: 5px; left: 92%; }
+
+        /* Bottom */
+        .r11 { bottom: 5px; left: 2%; }
+        .r12 { bottom: 5px; left: 12%; }
+        .r13 { bottom: 5px; left: 22%; }
+        .r14 { bottom: 5px; left: 32%; }
+        .r15 { bottom: 5px; left: 42%; }
+        .r16 { bottom: 5px; left: 52%; }
+        .r17 { bottom: 5px; left: 62%; }
+        .r18 { bottom: 5px; left: 72%; }
+        .r19 { bottom: 5px; left: 82%; }
+        .r20 { bottom: 5px; left: 92%; }
+
+        /* Left */
+        .r21 { left: 5px; top: 10%; }
+        .r22 { left: 5px; top: 25%; }
+        .r23 { left: 5px; top: 40%; }
+        .r24 { left: 5px; top: 55%; }
+        .r25 { left: 5px; top: 70%; }
+        .r26 { left: 5px; top: 85%; }
+
+        /* Right */
+        .r27 { right: 5px; top: 10%; }
+        .r28 { right: 5px; top: 25%; }
+        .r29 { right: 5px; top: 40%; }
+        .r30 { right: 5px; top: 55%; }
+        .r31 { right: 5px; top: 70%; }
+        .r32 { right: 5px; top: 85%; }
+
+        /* Main screen */
+        .screen {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .content {
+            z-index: 10;
+        }
+
+        .click-button {
+            border: none;
+            background: none;
+            font-size: 38px;
+            font-weight: 900;
+            cursor: pointer;
+            color: #111;
+            transition: 0.3s;
+        }
+
+        .click-button:hover {
+            transform: scale(1.08);
+            color: #d60000;
+        }
+
+        /* Second screen */
+        #secondPage {
+            display: none;
+            flex-direction: column;
+        }
+
+        .money-text {
+            font-size: 55px;
+            font-weight: 900;
+            color: #d60000;
+            animation: pop 0.7s ease;
+        }
+
+        .pookie {
+            font-size: 60px;
+            margin-top: 15px;
+        }
+
+        @keyframes pop {
+            0% {
+                transform: scale(0);
+            }
+            80% {
+                transform: scale(1.15);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .click-button {
+                font-size: 27px;
+            }
+
+            .money-text {
+                font-size: 38px;
+            }
+
+            .rose {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Roses around the border -->
+    <div class="rose-border">
+        <span class="rose r1">🌹</span>
+        <span class="rose r2">🌹</span>
+        <span class="rose r3">🌹</span>
+        <span class="rose r4">🌹</span>
+        <span class="rose r5">🌹</span>
+        <span class="rose r6">🌹</span>
+        <span class="rose r7">🌹</span>
+        <span class="rose r8">🌹</span>
+        <span class="rose r9">🌹</span>
+        <span class="rose r10">🌹</span>
+
+        <span class="rose r11">🌹</span>
+        <span class="rose r12">🌹</span>
+        <span class="rose r13">🌹</span>
+        <span class="rose r14">🌹</span>
+        <span class="rose r15">🌹</span>
+        <span class="rose r16">🌹</span>
+        <span class="rose r17">🌹</span>
+        <span class="rose r18">🌹</span>
+        <span class="rose r19">🌹</span>
+        <span class="rose r20">🌹</span>
+
+        <span class="rose r21">🌹</span>
+        <span class="rose r22">🌹</span>
+        <span class="rose r23">🌹</span>
+        <span class="rose r24">🌹</span>
+        <span class="rose r25">🌹</span>
+        <span class="rose r26">🌹</span>
+
+        <span class="rose r27">🌹</span>
+        <span class="rose r28">🌹</span>
+        <span class="rose r29">🌹</span>
+        <span class="rose r30">🌹</span>
+        <span class="rose r31">🌹</span>
+        <span class="rose r32">🌹</span>
+    </div>
+
+
+    <!-- First page -->
+    <div class="screen" id="firstPage">
+        <div class="content">
+            <button class="click-button" onclick="openPage()">
+                CLICK HERE AMMAR
+            </button>
+        </div>
+    </div>
+
+
+    <!-- Second page -->
+    <div class="screen" id="secondPage">
+        <div class="money-text">
+            SEND ME 200
+        </div>
+
+        <div class="pookie">
+            🥺👉👈
+        </div>
+    </div>
+
+
+    <script>
+        function openPage() {
+            document.getElementById("firstPage").style.display = "none";
+            document.getElementById("secondPage").style.display = "flex";
+        }
+    </script>
+
+</body>
+</html>
